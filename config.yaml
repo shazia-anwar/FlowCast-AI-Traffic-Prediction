@@ -1,0 +1,26 @@
+project:
+  name: FlowCast
+  random_state: 42
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed/flowcast_processed_data.csv
+  models: C:/FlowCast_Models
+  reports: reports
+  figures: reports/figures
+
+data:
+  traffic_file: traffic_sensor_log.csv
+  weather_file: weather_observations.csv
+  calendar_file: calendar_events.csv
+  test_size: 0.15
+  validation_size: 0.15
+
+models:
+  volume_target: traffic_volume
+  congestion_target: congestion_level
+  accident_target: accident_count
+  lstm_sequence_length: 12
+  lstm_epochs: 30
+  lstm_batch_size: 256
