@@ -1,3 +1,4 @@
+
 # Virtual environment
 .venv/
 venv/
@@ -29,3 +30,14 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Ignore all CSV files in data folders
+data/raw/*.csv
+data/interim/*.csv
+data/processed/*.csv
+
+# Ignore CSV files in reports
+reports/*.csv
+
+# Ignore documentation folder
+docs/

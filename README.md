@@ -44,6 +44,27 @@ The project uses three datasets:
 - Number of road segments: 25
 - Processed traffic records: 176,701
 
+### Dataset Files
+
+**Raw Data — `data/raw/`**
+
+- `traffic_sensor_log.csv`
+- `weather_observations.csv`
+- `calendar_events.csv`
+
+**Interim Data — `data/interim/`**
+
+- `cleaned_traffic_data.csv`
+- `cleaned_weather_data.csv`
+- `cleaned_calendar_data.csv`
+- `rejected_traffic_records.csv`
+
+**Processed Data — `data/processed/`**
+
+- `flowcast_processed_data.csv`
+
+**Note:** Dataset CSV files are excluded from Git tracking through `.gitignore`. They are not automatically included when cloning the repository and must be available locally to run the data pipeline.
+
 ## Technologies Used
 
 - Python
@@ -181,8 +202,18 @@ FlowCast/
 │
 ├── data/
 │   ├── raw/
+│   │   ├── traffic_sensor_log.csv
+│   │   ├── weather_observations.csv
+│   │   └── calendar_events.csv
+│   │
 │   ├── interim/
+│   │   ├── cleaned_traffic_data.csv
+│   │   ├── cleaned_weather_data.csv
+│   │   ├── cleaned_calendar_data.csv
+│   │   └── rejected_traffic_records.csv
+│   │
 │   └── processed/
+│       └── flowcast_processed_data.csv
 │
 ├── docs/
 │   ├── FlowCast_Data_Dictionary.docx
@@ -195,9 +226,20 @@ FlowCast/
 │
 ├── reports/
 │   ├── figures/
+│   │   ├── accident_risk_confusion_matrix.png
+│   │   ├── congestion_confusion_matrix.png
+│   │   ├── congestion_distribution.png
+│   │   ├── correlation_heatmap.png
+│   │   ├── hourly_traffic.png
+│   │   ├── missing_values.png
+│   │   ├── road_wise_traffic.png
+│   │   ├── traffic_volume_distribution.png
+│   │   ├── traffic_volume_outliers.png
+│   │   └── weather_vs_traffic.png
+│   │
 │   ├── data_quality.md
-│   ├── model_scoreboard.csv
-│   └── evaluation_results.csv
+│   ├── evaluation_results.csv
+│   └── model_scoreboard.csv
 │
 ├── src/
 │   ├── ingest.py
@@ -216,6 +258,32 @@ FlowCast/
 ├── .gitignore
 └── README.md
 ```
+
+### Reports and Visualizations
+
+The `reports` folder contains the data quality report, model evaluation outputs, and generated visualizations.
+
+**Data Quality Report**
+
+- `reports/data_quality.md`
+
+**Evaluation Reports**
+
+- `reports/evaluation_results.csv`
+- `reports/model_scoreboard.csv`
+
+**Figures — `reports/figures/`**
+
+1. `accident_risk_confusion_matrix.png`
+2. `congestion_confusion_matrix.png`
+3. `congestion_distribution.png`
+4. `correlation_heatmap.png`
+5. `hourly_traffic.png`
+6. `missing_values.png`
+7. `road_wise_traffic.png`
+8. `traffic_volume_distribution.png`
+9. `traffic_volume_outliers.png`
+10. `weather_vs_traffic.png`
 
 ## Installation and Setup
 
