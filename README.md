@@ -1,5 +1,9 @@
 # FlowCast – AI-Powered Smart Traffic Flow Prediction Platform
 
+## Live Demo
+
+**Streamlit Dashboard:** https://flowcast-ai-traffic-shazia.streamlit.app/
+
 ## Project Overview
 
 FlowCast is an AI-powered traffic analytics and prediction platform developed for the Northline Corridor.
@@ -66,7 +70,15 @@ Contains the final processed dataset:
 
 - `flowcast_processed_data.csv`
 
-Note: Dataset files are maintained locally and are excluded from Git tracking. They must be available in the configured locations to run the complete pipeline.
+**Dataset tracking note:**
+
+Raw and interim input datasets are maintained locally and excluded from Git tracking.
+
+The processed dataset used by the deployed dashboard is maintained separately under:
+
+`reports/runs/priority1_causal_v1/processed/flowcast_processed_data.csv`
+
+This dashboard dataset and its evaluation CSV are tracked in the GitHub repository so the deployed application can access them.
 
 ## Technologies Used
 
@@ -179,7 +191,7 @@ The following results are from the saved `flowcast_repro_v2` chronological test 
 - Congestion Macro-F1 is below the PRD target of 0.80.
 - Accident risk ROC-AUC is below the PRD target of 0.75.
 
-These metrics belong to the `flowcast_repro_v2` run. The separate Priority 1 dashboard artifacts should not be confused with these evaluation results.
+These metrics belong to the `flowcast_repro_v2` run. The separate `priority1_causal_v1` dashboard artifacts should not be confused with these evaluation results.
 
 ## Project Structure
 
@@ -187,22 +199,21 @@ These metrics belong to the `flowcast_repro_v2` run. The separate Priority 1 das
 FlowCast/
 │
 ├── dashboard/
-│   └── app.py
+│   ├── app.py
+│   └── requirements.txt
+│
+├── deployment_models/
+│   └── priority1_causal_v1/
+│       ├── accident_best_model.pkl
+│       ├── accident_best_threshold.pkl
+│       ├── congestion_best_model.pkl
+│       ├── model_features.pkl
+│       └── volume_best_model.pkl
 │
 ├── data/
 │   ├── raw/
-│   │   ├── calendar_events.csv
-│   │   ├── traffic_sensor_log.csv
-│   │   └── weather_observations.csv
-│   │
 │   ├── interim/
-│   │   ├── cleaned_calendar_data.csv
-│   │   ├── cleaned_traffic_data.csv
-│   │   ├── cleaned_weather_data.csv
-│   │   └── rejected_traffic_records.csv
-│   │
 │   └── processed/
-│       └── flowcast_processed_data.csv
 │
 ├── docs/
 │   ├── FlowCast_Data_Dictionary.docx
@@ -219,101 +230,16 @@ FlowCast/
 │   └── 03_modelling.ipynb
 │
 ├── reports/
-│   │
 │   ├── figures/
-│   │   ├── accident_risk_confusion_matrix.png
-│   │   ├── congestion_confusion_matrix.png
-│   │   ├── congestion_distribution.png
-│   │   ├── correlation_heatmap.png
-│   │   ├── hourly_traffic.png
-│   │   ├── missing_values.png
-│   │   ├── road_wise_traffic.png
-│   │   ├── traffic_volume_distribution.png
-│   │   ├── traffic_volume_outliers.png
-│   │   └── weather_vs_traffic.png
-│   │
 │   ├── model_cards/
 │   │   └── flowcast_repro_v2/
-│   │       ├── accident_decision_tree.md
-│   │       ├── accident_random_forest.md
-│   │       ├── accident_svm.md
-│   │       ├── accident_xgboost.md
-│   │       ├── congestion_decision_tree.md
-│   │       ├── congestion_random_forest.md
-│   │       ├── congestion_svm.md
-│   │       ├── lstm_traffic_volume.md
-│   │       ├── volume_decision_tree.md
-│   │       ├── volume_linear_regression.md
-│   │       ├── volume_random_forest.md
-│   │       └── volume_xgboost.md
-│   │
 │   ├── runs/
-│   │   │
 │   │   ├── flowcast_repro_v1/
-│   │   │   ├── figures/
-│   │   │   │   ├── accident_risk_confusion_matrix.png
-│   │   │   │   └── congestion_confusion_matrix.png
-│   │   │   ├── ingest/
-│   │   │   │   └── rejected_traffic_records.csv
-│   │   │   ├── interim/
-│   │   │   │   ├── descriptive/
-│   │   │   │   │   ├── cleaned_calendar_data.csv
-│   │   │   │   │   ├── cleaned_traffic_data.csv
-│   │   │   │   │   └── cleaned_weather_data.csv
-│   │   │   │   ├── model_calendar_data.csv
-│   │   │   │   ├── model_traffic_data.csv
-│   │   │   │   ├── model_weather_data.csv
-│   │   │   │   └── rejected_traffic_records.csv
-│   │   │   ├── processed/
-│   │   │   │   └── flowcast_processed_data.csv
-│   │   │   ├── reports/
-│   │   │   │   └── data_quality.md
-│   │   │   ├── baseline_artifact_replay.csv
-│   │   │   ├── classical_volume_test_predictions.csv
-│   │   │   ├── classification_test_keys.csv
-│   │   │   ├── eligibility_summary.csv
-│   │   │   ├── evaluation_eligibility.csv
-│   │   │   ├── evaluation_results.csv
-│   │   │   ├── lstm_evaluation_results.csv
-│   │   │   ├── lstm_volume_test_predictions.csv
-│   │   │   ├── model_scoreboard.csv
-│   │   │   └── volume_test_keys.csv
-│   │   │
 │   │   ├── flowcast_repro_v2/
-│   │   │   ├── figures/
-│   │   │   │   ├── accident_risk_confusion_matrix.png
-│   │   │   │   └── congestion_confusion_matrix.png
-│   │   │   ├── ingest/
-│   │   │   │   └── rejected_traffic_records.csv
-│   │   │   ├── interim/
-│   │   │   │   ├── descriptive/
-│   │   │   │   │   ├── cleaned_calendar_data.csv
-│   │   │   │   │   ├── cleaned_traffic_data.csv
-│   │   │   │   │   └── cleaned_weather_data.csv
-│   │   │   │   ├── model_calendar_data.csv
-│   │   │   │   ├── model_traffic_data.csv
-│   │   │   │   ├── model_weather_data.csv
-│   │   │   │   └── rejected_traffic_records.csv
-│   │   │   ├── processed/
-│   │   │   │   └── flowcast_processed_data.csv
-│   │   │   ├── reports/
-│   │   │   │   └── data_quality.md
-│   │   │   ├── baseline_artifact_replay.csv
-│   │   │   ├── classical_volume_test_predictions.csv
-│   │   │   ├── classification_test_keys.csv
-│   │   │   ├── eligibility_summary.csv
-│   │   │   ├── evaluation_eligibility.csv
-│   │   │   ├── evaluation_results.csv
-│   │   │   ├── lstm_evaluation_results.csv
-│   │   │   ├── lstm_volume_test_predictions.csv
-│   │   │   ├── model_scoreboard.csv
-│   │   │   └── volume_test_keys.csv
-│   │   │
 │   │   ├── priority1_causal_v1/
 │   │   ├── priority2_controlled_experiments_v1/
 │   │   ├── priority2_controlled_experiments_v2/
 │   │   └── priority2_horizon_safe_v1/
-│   │
 │   ├── data_quality.md
 │   ├── evaluation_results.csv
 │   ├── FlowCast_Final_Technical_Report.md
@@ -352,15 +278,15 @@ FlowCast/
 └── requirements.txt
 ```
 
-Note: The versioned run folders preserve outputs from separate pipeline and classification experiments. They are retained separately to maintain experiment history and result provenance.
+Note: Versioned run folders preserve outputs from separate pipeline and classification experiments. They are retained separately to maintain experiment history and result provenance.
 
 ## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd FlowCast
+git clone https://github.com/shazia-anwar/FlowCast-AI-Traffic-Prediction.git
+cd FlowCast-AI-Traffic-Prediction
 ```
 
 ### 2. Create and activate a virtual environment
@@ -389,13 +315,41 @@ For the dashboard:
 pip install -r requirements-dashboard.txt
 ```
 
-The required datasets and trained model artifacts must also be available in the locations configured by `config.yaml` and `project_config.py`. They are not automatically downloaded when cloning the repository.
+The required raw datasets and local pipeline model artifacts must be available in the locations configured by `config.yaml` and `project_config.py`.
 
-## Running the Dashboard
+The deployment dashboard uses the processed dataset and five model artifacts maintained in the repository.
+
+## Running the Dashboard Locally
 
 ```bash
 python -m streamlit run dashboard/app.py
 ```
+
+For the dashboard, use the compatible Python environment and package versions specified in `requirements-dashboard.txt`.
+
+## Streamlit Cloud Deployment
+
+FlowCast is deployed using Streamlit Community Cloud.
+
+**Live application:**
+
+https://flowcast-ai-traffic-shazia.streamlit.app/
+
+Deployment configuration:
+
+- GitHub repository: `shazia-anwar/FlowCast-AI-Traffic-Prediction`
+- Branch: `main`
+- Main file: `dashboard/app.py`
+- Python version: 3.12
+- Dashboard dependencies: `dashboard/requirements.txt`
+
+The following environment variable is configured in Streamlit Cloud Secrets:
+
+```toml
+FLOWCAST_EXISTING_MODEL_ROOT = "deployment_models"
+```
+
+This allows the dashboard to locate its deployment model artifacts in the repository.
 
 ## Running Tests
 
