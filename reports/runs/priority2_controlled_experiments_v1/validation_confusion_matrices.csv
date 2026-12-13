@@ -1,0 +1,313 @@
+Task,Fold,Experiment,Actual,Predicted,Count
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Free-flow,13171
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Moderate,1236
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Heavy,10
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Free-flow,289
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Moderate,3804
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Heavy,903
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Severe,129
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Moderate,246
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Heavy,881
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Severe,302
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Moderate,10
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Heavy,236
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Severe,731
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Free-flow,13171
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Moderate,1236
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Heavy,10
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Free-flow,289
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Moderate,3765
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Heavy,934
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Severe,137
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Moderate,236
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Heavy,874
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Severe,319
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Moderate,9
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Heavy,225
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Severe,743
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Free-flow,13171
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Moderate,1235
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Heavy,11
+Congestion,fold_1,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Free-flow,289
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Moderate,3733
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Heavy,961
+Congestion,fold_1,RF_HS_weight_1.00,Moderate,Severe,142
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Moderate,228
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Heavy,869
+Congestion,fold_1,RF_HS_weight_1.00,Heavy,Severe,332
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Moderate,8
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Heavy,214
+Congestion,fold_1,RF_HS_weight_1.00,Severe,Severe,755
+Congestion,fold_1,RF_HS_weight_1.25,Free-flow,Free-flow,13190
+Congestion,fold_1,RF_HS_weight_1.25,Free-flow,Moderate,1217
+Congestion,fold_1,RF_HS_weight_1.25,Free-flow,Heavy,10
+Congestion,fold_1,RF_HS_weight_1.25,Free-flow,Severe,0
+Congestion,fold_1,RF_HS_weight_1.25,Moderate,Free-flow,294
+Congestion,fold_1,RF_HS_weight_1.25,Moderate,Moderate,3767
+Congestion,fold_1,RF_HS_weight_1.25,Moderate,Heavy,934
+Congestion,fold_1,RF_HS_weight_1.25,Moderate,Severe,130
+Congestion,fold_1,RF_HS_weight_1.25,Heavy,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.25,Heavy,Moderate,231
+Congestion,fold_1,RF_HS_weight_1.25,Heavy,Heavy,896
+Congestion,fold_1,RF_HS_weight_1.25,Heavy,Severe,302
+Congestion,fold_1,RF_HS_weight_1.25,Severe,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.25,Severe,Moderate,8
+Congestion,fold_1,RF_HS_weight_1.25,Severe,Heavy,242
+Congestion,fold_1,RF_HS_weight_1.25,Severe,Severe,727
+Congestion,fold_1,RF_HS_weight_1.50,Free-flow,Free-flow,13224
+Congestion,fold_1,RF_HS_weight_1.50,Free-flow,Moderate,1182
+Congestion,fold_1,RF_HS_weight_1.50,Free-flow,Heavy,11
+Congestion,fold_1,RF_HS_weight_1.50,Free-flow,Severe,0
+Congestion,fold_1,RF_HS_weight_1.50,Moderate,Free-flow,288
+Congestion,fold_1,RF_HS_weight_1.50,Moderate,Moderate,3737
+Congestion,fold_1,RF_HS_weight_1.50,Moderate,Heavy,970
+Congestion,fold_1,RF_HS_weight_1.50,Moderate,Severe,130
+Congestion,fold_1,RF_HS_weight_1.50,Heavy,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.50,Heavy,Moderate,224
+Congestion,fold_1,RF_HS_weight_1.50,Heavy,Heavy,904
+Congestion,fold_1,RF_HS_weight_1.50,Heavy,Severe,301
+Congestion,fold_1,RF_HS_weight_1.50,Severe,Free-flow,0
+Congestion,fold_1,RF_HS_weight_1.50,Severe,Moderate,8
+Congestion,fold_1,RF_HS_weight_1.50,Severe,Heavy,239
+Congestion,fold_1,RF_HS_weight_1.50,Severe,Severe,730
+Accident Risk,fold_1,LinearSVC_C_0.5,0,0,13078
+Accident Risk,fold_1,LinearSVC_C_0.5,0,1,8667
+Accident Risk,fold_1,LinearSVC_C_0.5,1,0,77
+Accident Risk,fold_1,LinearSVC_C_0.5,1,1,126
+Accident Risk,fold_1,LinearSVC_C_1,0,0,13078
+Accident Risk,fold_1,LinearSVC_C_1,0,1,8667
+Accident Risk,fold_1,LinearSVC_C_1,1,0,77
+Accident Risk,fold_1,LinearSVC_C_1,1,1,126
+Accident Risk,fold_1,LinearSVC_C_2,0,0,13080
+Accident Risk,fold_1,LinearSVC_C_2,0,1,8665
+Accident Risk,fold_1,LinearSVC_C_2,1,0,77
+Accident Risk,fold_1,LinearSVC_C_2,1,1,126
+Accident Risk,fold_1,XGBoost_scale_factor_0.75,0,0,20794
+Accident Risk,fold_1,XGBoost_scale_factor_0.75,0,1,951
+Accident Risk,fold_1,XGBoost_scale_factor_0.75,1,0,183
+Accident Risk,fold_1,XGBoost_scale_factor_0.75,1,1,20
+Accident Risk,fold_1,XGBoost_scale_factor_1.00,0,0,20263
+Accident Risk,fold_1,XGBoost_scale_factor_1.00,0,1,1482
+Accident Risk,fold_1,XGBoost_scale_factor_1.00,1,0,175
+Accident Risk,fold_1,XGBoost_scale_factor_1.00,1,1,28
+Accident Risk,fold_1,XGBoost_scale_factor_1.25,0,0,19609
+Accident Risk,fold_1,XGBoost_scale_factor_1.25,0,1,2136
+Accident Risk,fold_1,XGBoost_scale_factor_1.25,1,0,166
+Accident Risk,fold_1,XGBoost_scale_factor_1.25,1,1,37
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Free-flow,23131
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Moderate,1503
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Free-flow,689
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Moderate,8067
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Heavy,953
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Severe,51
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Free-flow,1
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Moderate,663
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Heavy,2194
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Severe,788
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Moderate,49
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Heavy,559
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Severe,1431
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Free-flow,23131
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Moderate,1503
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Free-flow,689
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Moderate,8042
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Heavy,977
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Severe,52
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Free-flow,1
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Moderate,641
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Heavy,2182
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Severe,822
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Moderate,47
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Heavy,531
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Severe,1461
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Free-flow,23131
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Moderate,1503
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_2,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Free-flow,689
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Moderate,8016
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Heavy,1003
+Congestion,fold_2,RF_HS_weight_1.00,Moderate,Severe,52
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Free-flow,1
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Moderate,612
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Heavy,2176
+Congestion,fold_2,RF_HS_weight_1.00,Heavy,Severe,857
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Moderate,45
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Heavy,508
+Congestion,fold_2,RF_HS_weight_1.00,Severe,Severe,1486
+Congestion,fold_2,RF_HS_weight_1.25,Free-flow,Free-flow,23166
+Congestion,fold_2,RF_HS_weight_1.25,Free-flow,Moderate,1468
+Congestion,fold_2,RF_HS_weight_1.25,Free-flow,Heavy,0
+Congestion,fold_2,RF_HS_weight_1.25,Free-flow,Severe,0
+Congestion,fold_2,RF_HS_weight_1.25,Moderate,Free-flow,683
+Congestion,fold_2,RF_HS_weight_1.25,Moderate,Moderate,8046
+Congestion,fold_2,RF_HS_weight_1.25,Moderate,Heavy,977
+Congestion,fold_2,RF_HS_weight_1.25,Moderate,Severe,54
+Congestion,fold_2,RF_HS_weight_1.25,Heavy,Free-flow,1
+Congestion,fold_2,RF_HS_weight_1.25,Heavy,Moderate,652
+Congestion,fold_2,RF_HS_weight_1.25,Heavy,Heavy,2191
+Congestion,fold_2,RF_HS_weight_1.25,Heavy,Severe,802
+Congestion,fold_2,RF_HS_weight_1.25,Severe,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.25,Severe,Moderate,42
+Congestion,fold_2,RF_HS_weight_1.25,Severe,Heavy,546
+Congestion,fold_2,RF_HS_weight_1.25,Severe,Severe,1451
+Congestion,fold_2,RF_HS_weight_1.50,Free-flow,Free-flow,23148
+Congestion,fold_2,RF_HS_weight_1.50,Free-flow,Moderate,1486
+Congestion,fold_2,RF_HS_weight_1.50,Free-flow,Heavy,0
+Congestion,fold_2,RF_HS_weight_1.50,Free-flow,Severe,0
+Congestion,fold_2,RF_HS_weight_1.50,Moderate,Free-flow,703
+Congestion,fold_2,RF_HS_weight_1.50,Moderate,Moderate,7996
+Congestion,fold_2,RF_HS_weight_1.50,Moderate,Heavy,1008
+Congestion,fold_2,RF_HS_weight_1.50,Moderate,Severe,53
+Congestion,fold_2,RF_HS_weight_1.50,Heavy,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.50,Heavy,Moderate,631
+Congestion,fold_2,RF_HS_weight_1.50,Heavy,Heavy,2215
+Congestion,fold_2,RF_HS_weight_1.50,Heavy,Severe,800
+Congestion,fold_2,RF_HS_weight_1.50,Severe,Free-flow,0
+Congestion,fold_2,RF_HS_weight_1.50,Severe,Moderate,37
+Congestion,fold_2,RF_HS_weight_1.50,Severe,Heavy,552
+Congestion,fold_2,RF_HS_weight_1.50,Severe,Severe,1450
+Accident Risk,fold_2,LinearSVC_C_0.5,0,0,26863
+Accident Risk,fold_2,LinearSVC_C_0.5,0,1,12828
+Accident Risk,fold_2,LinearSVC_C_0.5,1,0,192
+Accident Risk,fold_2,LinearSVC_C_0.5,1,1,196
+Accident Risk,fold_2,LinearSVC_C_1,0,0,26864
+Accident Risk,fold_2,LinearSVC_C_1,0,1,12827
+Accident Risk,fold_2,LinearSVC_C_1,1,0,192
+Accident Risk,fold_2,LinearSVC_C_1,1,1,196
+Accident Risk,fold_2,LinearSVC_C_2,0,0,26865
+Accident Risk,fold_2,LinearSVC_C_2,0,1,12826
+Accident Risk,fold_2,LinearSVC_C_2,1,0,192
+Accident Risk,fold_2,LinearSVC_C_2,1,1,196
+Accident Risk,fold_2,XGBoost_scale_factor_0.75,0,0,37406
+Accident Risk,fold_2,XGBoost_scale_factor_0.75,0,1,2285
+Accident Risk,fold_2,XGBoost_scale_factor_0.75,1,0,350
+Accident Risk,fold_2,XGBoost_scale_factor_0.75,1,1,38
+Accident Risk,fold_2,XGBoost_scale_factor_1.00,0,0,35922
+Accident Risk,fold_2,XGBoost_scale_factor_1.00,0,1,3769
+Accident Risk,fold_2,XGBoost_scale_factor_1.00,1,0,328
+Accident Risk,fold_2,XGBoost_scale_factor_1.00,1,1,60
+Accident Risk,fold_2,XGBoost_scale_factor_1.25,0,0,34187
+Accident Risk,fold_2,XGBoost_scale_factor_1.25,0,1,5504
+Accident Risk,fold_2,XGBoost_scale_factor_1.25,1,0,305
+Accident Risk,fold_2,XGBoost_scale_factor_1.25,1,1,83
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Free-flow,14574
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Moderate,1128
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Free-flow,399
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Moderate,5111
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Heavy,710
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Severe,24
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Moderate,319
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Heavy,1598
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Severe,553
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Moderate,3
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Heavy,437
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Severe,932
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Free-flow,14574
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Moderate,1128
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Free-flow,399
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Moderate,5097
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Heavy,720
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Severe,28
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Moderate,306
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Heavy,1570
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Severe,594
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Moderate,3
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Heavy,414
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Severe,955
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Free-flow,14574
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Moderate,1128
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Heavy,0
+Congestion,fold_3,RF_HS_weight_1.00,Free-flow,Severe,0
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Free-flow,399
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Moderate,5071
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Heavy,744
+Congestion,fold_3,RF_HS_weight_1.00,Moderate,Severe,30
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Moderate,300
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Heavy,1549
+Congestion,fold_3,RF_HS_weight_1.00,Heavy,Severe,621
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Moderate,3
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Heavy,400
+Congestion,fold_3,RF_HS_weight_1.00,Severe,Severe,969
+Congestion,fold_3,RF_HS_weight_1.25,Free-flow,Free-flow,14586
+Congestion,fold_3,RF_HS_weight_1.25,Free-flow,Moderate,1116
+Congestion,fold_3,RF_HS_weight_1.25,Free-flow,Heavy,0
+Congestion,fold_3,RF_HS_weight_1.25,Free-flow,Severe,0
+Congestion,fold_3,RF_HS_weight_1.25,Moderate,Free-flow,402
+Congestion,fold_3,RF_HS_weight_1.25,Moderate,Moderate,5086
+Congestion,fold_3,RF_HS_weight_1.25,Moderate,Heavy,732
+Congestion,fold_3,RF_HS_weight_1.25,Moderate,Severe,24
+Congestion,fold_3,RF_HS_weight_1.25,Heavy,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.25,Heavy,Moderate,309
+Congestion,fold_3,RF_HS_weight_1.25,Heavy,Heavy,1588
+Congestion,fold_3,RF_HS_weight_1.25,Heavy,Severe,573
+Congestion,fold_3,RF_HS_weight_1.25,Severe,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.25,Severe,Moderate,3
+Congestion,fold_3,RF_HS_weight_1.25,Severe,Heavy,447
+Congestion,fold_3,RF_HS_weight_1.25,Severe,Severe,922
+Congestion,fold_3,RF_HS_weight_1.50,Free-flow,Free-flow,14579
+Congestion,fold_3,RF_HS_weight_1.50,Free-flow,Moderate,1123
+Congestion,fold_3,RF_HS_weight_1.50,Free-flow,Heavy,0
+Congestion,fold_3,RF_HS_weight_1.50,Free-flow,Severe,0
+Congestion,fold_3,RF_HS_weight_1.50,Moderate,Free-flow,400
+Congestion,fold_3,RF_HS_weight_1.50,Moderate,Moderate,5075
+Congestion,fold_3,RF_HS_weight_1.50,Moderate,Heavy,744
+Congestion,fold_3,RF_HS_weight_1.50,Moderate,Severe,25
+Congestion,fold_3,RF_HS_weight_1.50,Heavy,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.50,Heavy,Moderate,301
+Congestion,fold_3,RF_HS_weight_1.50,Heavy,Heavy,1591
+Congestion,fold_3,RF_HS_weight_1.50,Heavy,Severe,578
+Congestion,fold_3,RF_HS_weight_1.50,Severe,Free-flow,0
+Congestion,fold_3,RF_HS_weight_1.50,Severe,Moderate,3
+Congestion,fold_3,RF_HS_weight_1.50,Severe,Heavy,435
+Congestion,fold_3,RF_HS_weight_1.50,Severe,Severe,934
+Accident Risk,fold_3,LinearSVC_C_0.5,0,0,17268
+Accident Risk,fold_3,LinearSVC_C_0.5,0,1,8288
+Accident Risk,fold_3,LinearSVC_C_0.5,1,0,131
+Accident Risk,fold_3,LinearSVC_C_0.5,1,1,101
+Accident Risk,fold_3,LinearSVC_C_1,0,0,17268
+Accident Risk,fold_3,LinearSVC_C_1,0,1,8288
+Accident Risk,fold_3,LinearSVC_C_1,1,0,131
+Accident Risk,fold_3,LinearSVC_C_1,1,1,101
+Accident Risk,fold_3,LinearSVC_C_2,0,0,17268
+Accident Risk,fold_3,LinearSVC_C_2,0,1,8288
+Accident Risk,fold_3,LinearSVC_C_2,1,0,131
+Accident Risk,fold_3,LinearSVC_C_2,1,1,101
+Accident Risk,fold_3,XGBoost_scale_factor_0.75,0,0,23627
+Accident Risk,fold_3,XGBoost_scale_factor_0.75,0,1,1929
+Accident Risk,fold_3,XGBoost_scale_factor_0.75,1,0,197
+Accident Risk,fold_3,XGBoost_scale_factor_0.75,1,1,35
+Accident Risk,fold_3,XGBoost_scale_factor_1.00,0,0,22684
+Accident Risk,fold_3,XGBoost_scale_factor_1.00,0,1,2872
+Accident Risk,fold_3,XGBoost_scale_factor_1.00,1,0,191
+Accident Risk,fold_3,XGBoost_scale_factor_1.00,1,1,41
+Accident Risk,fold_3,XGBoost_scale_factor_1.25,0,0,21453
+Accident Risk,fold_3,XGBoost_scale_factor_1.25,0,1,4103
+Accident Risk,fold_3,XGBoost_scale_factor_1.25,1,0,180
+Accident Risk,fold_3,XGBoost_scale_factor_1.25,1,1,52

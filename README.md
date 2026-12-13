@@ -2,68 +2,71 @@
 
 ## Project Overview
 
-FlowCast is an AI-powered traffic analytics and prediction platform designed for the Northline Corridor.
+FlowCast is an AI-powered traffic analytics and prediction platform developed for the Northline Corridor.
 
-The system analyzes historical traffic sensor data, weather observations, and calendar events to predict:
+It analyzes historical traffic sensor data, weather observations, and calendar events to understand traffic conditions and generate next-window predictions.
 
-- Traffic Volume
-- Traffic Congestion
-- Travel Time
-- Accident Risk
+The platform focuses on:
 
-FlowCast provides traffic insights and next-window predictions to support traffic analysis and decision-making.
+- Traffic Volume Prediction
+- Traffic Congestion Classification
+- Travel Time Analysis
+- Accident Risk Prediction
 
-**Note:** FlowCast is a traffic decision-support system. It does not directly control traffic signals or use a live streaming sensor feed.
+FlowCast provides an interactive Streamlit dashboard for exploring traffic patterns, comparing road segments, and viewing prediction results.
+
+**Note:** FlowCast is a historical-data-based traffic decision-support system. It does not use live sensor streaming or directly control traffic signals.
 
 ## Project Objectives
 
-- Analyze historical traffic patterns across 25 road segments.
-- Process and integrate traffic, weather, and calendar datasets.
-- Perform data cleaning and feature engineering.
-- Develop machine learning models for traffic prediction.
-- Implement an LSTM-based deep learning model.
-- Evaluate model performance using appropriate metrics.
-- Visualize traffic patterns and predictions through an interactive dashboard.
-
-## Project Documentation
-
-The `docs` folder contains the original project documents:
-
-- **FlowCast_PRD.docx** – Project requirements, objectives, scope, functional requirements, and success criteria.
-- **FlowCast_Data_Dictionary.docx** – Dataset descriptions, column definitions, and data information.
+- Analyze traffic patterns across 25 road segments.
+- Integrate traffic, weather, and calendar datasets.
+- Clean and preprocess the collected data.
+- Perform feature engineering.
+- Develop machine learning and deep learning models.
+- Evaluate model performance.
+- Visualize traffic trends and predictions through an interactive dashboard.
 
 ## Dataset Information
 
-The project uses three datasets:
+FlowCast uses three datasets:
 
 1. `traffic_sensor_log.csv`
 2. `weather_observations.csv`
 3. `calendar_events.csv`
 
+**Dataset details:**
+
 - Dataset period: January 1, 2025 – May 31, 2025
 - Number of road segments: 25
 - Processed traffic records: 176,701
 
-### Dataset Files
+### Data Directory
 
-**Raw Data — `data/raw/`**
+**Raw Data – `data/raw/`**
+
+Contains the original input datasets:
 
 - `traffic_sensor_log.csv`
 - `weather_observations.csv`
 - `calendar_events.csv`
 
-**Interim Data — `data/interim/`**
+**Interim Data – `data/interim/`**
 
+Contains cleaned and intermediate datasets:
+
+- `cleaned_calendar_data.csv`
 - `cleaned_traffic_data.csv`
 - `cleaned_weather_data.csv`
-- `cleaned_calendar_data.csv`
 - `rejected_traffic_records.csv`
 
-**Processed Data — `data/processed/`**
+**Processed Data – `data/processed/`**
+
+Contains the final processed dataset:
 
 - `flowcast_processed_data.csv`
 
-**Note:** Dataset CSV files are excluded from Git tracking through `.gitignore`. They are not automatically included when cloning the repository and must be available locally to run the data pipeline.
+Note: Dataset files are maintained locally and are excluded from Git tracking. They must be available in the configured locations to run the complete pipeline.
 
 ## Technologies Used
 
@@ -77,21 +80,23 @@ The project uses three datasets:
 - Seaborn
 - Plotly
 - Streamlit
-- Jupyter Notebook
 - Joblib
+- Jupyter Notebook
 
 ## Data Processing
 
-The data processing pipeline includes:
+The data processing workflow includes:
 
 - Data ingestion and validation
 - Duplicate record handling
 - Missing value treatment
-- Invalid value detection
-- Outlier analysis
-- Congestion level derivation using the Volume-to-Capacity ratio
-- Weather and calendar data integration
+- Invalid record detection
+- Traffic, weather, and calendar data integration
+- Congestion level calculation
 - Feature engineering
+- Historical lag and rolling features
+- Chronological data preparation
+- Leakage-aware model evaluation
 
 ## Machine Learning Models
 
@@ -106,13 +111,13 @@ The data processing pipeline includes:
 
 - Decision Tree Classifier
 - Random Forest Classifier
-- Support Vector Machine
+- Support Vector Machine (SVM)
 
 ### Accident Risk Prediction
 
 - Decision Tree Classifier
 - Random Forest Classifier
-- Support Vector Machine
+- Support Vector Machine (SVM)
 - XGBoost Classifier
 
 ### Deep Learning
@@ -121,7 +126,7 @@ The data processing pipeline includes:
 
 ## Streamlit Dashboard
 
-The interactive dashboard includes nine views:
+The FlowCast dashboard provides nine views:
 
 1. Live Prediction
 2. Historical Trends
@@ -133,64 +138,48 @@ The interactive dashboard includes nine views:
 8. Prediction Confidence
 9. Weather vs Traffic
 
-The Live Prediction view uses the latest available historical records to generate next-window predictions. It is not a live sensor streaming system.
+The prediction view uses the latest available historical records to generate a next 30-minute prediction. It is not a live sensor feed.
 
-## Model Evaluation Results
+## Model Performance
 
-All results below are from the current chronological test evaluation.
+The following results are from the saved `flowcast_repro_v2` chronological test evaluation.
 
-### Traffic Volume Prediction – Random Forest
+### Traffic Volume Prediction
 
-| Metric | Result |
-|---|---:|
-| RMSE | 60.34 |
-| MAE | 40.76 |
-| MAPE | 9.68% |
-| R² Score | 0.9557 |
+| Metric | XGBoost | LSTM |
+|---|---:|---:|
+| RMSE | 60.9396 | 59.9459 |
+| MAE | 41.4996 | 40.4844 |
+| MAPE | 9.9135% | 9.6321% |
+| R² | 0.9559 | 0.9574 |
 
-### Congestion Classification
-
-| Metric | Result |
-|---|---:|
-| Accuracy | 0.8658 |
-| Precision | 0.7475 |
-| Recall | 0.7733 |
-| F1 Score | 0.7597 |
-| ROC-AUC | 0.9711 |
-
-### Accident Risk Prediction
+### Congestion Classification – Random Forest
 
 | Metric | Result |
 |---|---:|
-| Accuracy | 0.9437 |
-| Precision | 0.0313 |
-| Recall | 0.1626 |
-| F1 Score | 0.0525 |
-| ROC-AUC | 0.6377 |
+| Accuracy | 0.8633 |
+| Precision | 0.7465 |
+| Recall | 0.7741 |
+| Macro-F1 | 0.7594 |
+| ROC-AUC | 0.9703 |
 
-### LSTM Traffic Volume Prediction
+### Accident Risk Prediction – Linear SVM
 
 | Metric | Result |
 |---|---:|
-| RMSE | 61.09 |
-| MAE | 40.98 |
-| MAPE | 10.00% |
-| R² Score | 0.9546 |
+| Accuracy | 0.9390 |
+| Precision | 0.0325 |
+| Recall | 0.1847 |
+| F1-score | 0.0552 |
+| ROC-AUC | 0.6415 |
 
-### Model Comparison
+### Performance Summary
 
-The Random Forest model achieved a lower test RMSE of 60.34 compared with the LSTM model's RMSE of 61.09.
+- Traffic volume MAPE meets the PRD target of 12% or below.
+- Congestion Macro-F1 is below the PRD target of 0.80.
+- Accident risk ROC-AUC is below the PRD target of 0.75.
 
-Therefore, the LSTM model did not outperform the best classical model in the current experiment.
-
-## Current Limitations
-
-- Congestion classification has not yet reached the PRD target F1 score of 0.80.
-- Accident risk prediction has not yet reached the PRD target ROC-AUC of 0.75.
-- LSTM has not outperformed the best classical traffic volume model.
-- Accident records are highly imbalanced.
-- The dashboard uses historical data for next-window forecasting rather than live sensor streaming.
-- Further work is required to complete all PRD dashboard and deployment requirements.
+These metrics belong to the `flowcast_repro_v2` run. The separate Priority 1 dashboard artifacts should not be confused with these evaluation results.
 
 ## Project Structure
 
@@ -202,14 +191,14 @@ FlowCast/
 │
 ├── data/
 │   ├── raw/
+│   │   ├── calendar_events.csv
 │   │   ├── traffic_sensor_log.csv
-│   │   ├── weather_observations.csv
-│   │   └── calendar_events.csv
+│   │   └── weather_observations.csv
 │   │
 │   ├── interim/
+│   │   ├── cleaned_calendar_data.csv
 │   │   ├── cleaned_traffic_data.csv
 │   │   ├── cleaned_weather_data.csv
-│   │   ├── cleaned_calendar_data.csv
 │   │   └── rejected_traffic_records.csv
 │   │
 │   └── processed/
@@ -219,12 +208,18 @@ FlowCast/
 │   ├── FlowCast_Data_Dictionary.docx
 │   └── FlowCast_PRD.docx
 │
+├── models/
+│   ├── model_features.pkl
+│   ├── volume_decision_tree.pkl
+│   └── volume_linear_regression.pkl
+│
 ├── notebooks/
 │   ├── 01_eda.ipynb
 │   ├── 02_cleaning.ipynb
 │   └── 03_modelling.ipynb
 │
 ├── reports/
+│   │
 │   ├── figures/
 │   │   ├── accident_risk_confusion_matrix.png
 │   │   ├── congestion_confusion_matrix.png
@@ -237,53 +232,127 @@ FlowCast/
 │   │   ├── traffic_volume_outliers.png
 │   │   └── weather_vs_traffic.png
 │   │
+│   ├── model_cards/
+│   │   └── flowcast_repro_v2/
+│   │       ├── accident_decision_tree.md
+│   │       ├── accident_random_forest.md
+│   │       ├── accident_svm.md
+│   │       ├── accident_xgboost.md
+│   │       ├── congestion_decision_tree.md
+│   │       ├── congestion_random_forest.md
+│   │       ├── congestion_svm.md
+│   │       ├── lstm_traffic_volume.md
+│   │       ├── volume_decision_tree.md
+│   │       ├── volume_linear_regression.md
+│   │       ├── volume_random_forest.md
+│   │       └── volume_xgboost.md
+│   │
+│   ├── runs/
+│   │   │
+│   │   ├── flowcast_repro_v1/
+│   │   │   ├── figures/
+│   │   │   │   ├── accident_risk_confusion_matrix.png
+│   │   │   │   └── congestion_confusion_matrix.png
+│   │   │   ├── ingest/
+│   │   │   │   └── rejected_traffic_records.csv
+│   │   │   ├── interim/
+│   │   │   │   ├── descriptive/
+│   │   │   │   │   ├── cleaned_calendar_data.csv
+│   │   │   │   │   ├── cleaned_traffic_data.csv
+│   │   │   │   │   └── cleaned_weather_data.csv
+│   │   │   │   ├── model_calendar_data.csv
+│   │   │   │   ├── model_traffic_data.csv
+│   │   │   │   ├── model_weather_data.csv
+│   │   │   │   └── rejected_traffic_records.csv
+│   │   │   ├── processed/
+│   │   │   │   └── flowcast_processed_data.csv
+│   │   │   ├── reports/
+│   │   │   │   └── data_quality.md
+│   │   │   ├── baseline_artifact_replay.csv
+│   │   │   ├── classical_volume_test_predictions.csv
+│   │   │   ├── classification_test_keys.csv
+│   │   │   ├── eligibility_summary.csv
+│   │   │   ├── evaluation_eligibility.csv
+│   │   │   ├── evaluation_results.csv
+│   │   │   ├── lstm_evaluation_results.csv
+│   │   │   ├── lstm_volume_test_predictions.csv
+│   │   │   ├── model_scoreboard.csv
+│   │   │   └── volume_test_keys.csv
+│   │   │
+│   │   ├── flowcast_repro_v2/
+│   │   │   ├── figures/
+│   │   │   │   ├── accident_risk_confusion_matrix.png
+│   │   │   │   └── congestion_confusion_matrix.png
+│   │   │   ├── ingest/
+│   │   │   │   └── rejected_traffic_records.csv
+│   │   │   ├── interim/
+│   │   │   │   ├── descriptive/
+│   │   │   │   │   ├── cleaned_calendar_data.csv
+│   │   │   │   │   ├── cleaned_traffic_data.csv
+│   │   │   │   │   └── cleaned_weather_data.csv
+│   │   │   │   ├── model_calendar_data.csv
+│   │   │   │   ├── model_traffic_data.csv
+│   │   │   │   ├── model_weather_data.csv
+│   │   │   │   └── rejected_traffic_records.csv
+│   │   │   ├── processed/
+│   │   │   │   └── flowcast_processed_data.csv
+│   │   │   ├── reports/
+│   │   │   │   └── data_quality.md
+│   │   │   ├── baseline_artifact_replay.csv
+│   │   │   ├── classical_volume_test_predictions.csv
+│   │   │   ├── classification_test_keys.csv
+│   │   │   ├── eligibility_summary.csv
+│   │   │   ├── evaluation_eligibility.csv
+│   │   │   ├── evaluation_results.csv
+│   │   │   ├── lstm_evaluation_results.csv
+│   │   │   ├── lstm_volume_test_predictions.csv
+│   │   │   ├── model_scoreboard.csv
+│   │   │   └── volume_test_keys.csv
+│   │   │
+│   │   ├── priority1_causal_v1/
+│   │   ├── priority2_controlled_experiments_v1/
+│   │   ├── priority2_controlled_experiments_v2/
+│   │   └── priority2_horizon_safe_v1/
+│   │
 │   ├── data_quality.md
 │   ├── evaluation_results.csv
+│   ├── FlowCast_Final_Technical_Report.md
 │   └── model_scoreboard.csv
 │
 ├── src/
-│   ├── ingest.py
+│   ├── classification_experiments.py
+│   ├── classification_workflow.py
 │   ├── clean.py
-│   ├── features.py
-│   ├── ml_models.py
 │   ├── dl_model.py
 │   ├── evaluate.py
+│   ├── features.py
+│   ├── ingest.py
+│   ├── ml_models.py
+│   ├── project_config.py
+│   ├── run_pipeline.py
 │   └── utils.py
 │
 ├── tests/
-│   └── test_data.py
+│   ├── test_classification_experiments.py
+│   ├── test_classification_split.py
+│   ├── test_dashboard_integration.py
+│   ├── test_data.py
+│   ├── test_evaluation_output_protection.py
+│   ├── test_ml_forecast_horizons.py
+│   ├── test_ml_model_split.py
+│   ├── test_project_config.py
+│   ├── test_run_output_safety.py
+│   ├── test_run_pipeline.py
+│   └── test_speed_forecast_features.py
 │
-├── config.yaml
-├── requirements.txt
 ├── .gitignore
-└── README.md
+├── config.yaml
+├── README.md
+├── requirements-dashboard.txt
+└── requirements.txt
 ```
 
-### Reports and Visualizations
-
-The `reports` folder contains the data quality report, model evaluation outputs, and generated visualizations.
-
-**Data Quality Report**
-
-- `reports/data_quality.md`
-
-**Evaluation Reports**
-
-- `reports/evaluation_results.csv`
-- `reports/model_scoreboard.csv`
-
-**Figures — `reports/figures/`**
-
-1. `accident_risk_confusion_matrix.png`
-2. `congestion_confusion_matrix.png`
-3. `congestion_distribution.png`
-4. `correlation_heatmap.png`
-5. `hourly_traffic.png`
-6. `missing_values.png`
-7. `road_wise_traffic.png`
-8. `traffic_volume_distribution.png`
-9. `traffic_volume_outliers.png`
-10. `weather_vs_traffic.png`
+Note: The versioned run folders preserve outputs from separate pipeline and classification experiments. They are retained separately to maintain experiment history and result provenance.
 
 ## Installation and Setup
 
@@ -294,61 +363,64 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd FlowCast
 ```
 
-### 2. Create a virtual environment
+### 2. Create and activate a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the environment
-
 Windows:
 
-```bash
+```cmd
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 3. Install dependencies
+
+For the pipeline:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Running the Project
-
-Run the scripts in the following order:
+For the dashboard:
 
 ```bash
-python src/ingest.py
-python src/clean.py
-python src/features.py
-python src/ml_models.py
-python src/evaluate.py
-python src/dl_model.py
+pip install -r requirements-dashboard.txt
 ```
 
-### Launch the Dashboard
+The required datasets and trained model artifacts must also be available in the locations configured by `config.yaml` and `project_config.py`. They are not automatically downloaded when cloning the repository.
+
+## Running the Dashboard
 
 ```bash
-streamlit run dashboard/app.py
+python -m streamlit run dashboard/app.py
 ```
 
 ## Running Tests
 
 ```bash
-python -m pytest tests/test_data.py -v
+python -m pytest -q
 ```
 
-Current dataset validation tests: 4 passed.
+Latest local test result: **38 passed**.
 
-## Project Status
+## Project Documentation
 
-The core data ingestion, cleaning, feature engineering, machine learning, LSTM implementation, model evaluation, and nine-view Streamlit dashboard have been implemented.
+- `docs/FlowCast_PRD.docx` – Project requirements and objectives.
+- `docs/FlowCast_Data_Dictionary.docx` – Dataset and column descriptions.
+- `reports/FlowCast_Final_Technical_Report.md` – Detailed project evaluation and findings.
+- `reports/model_cards/` – Individual model documentation.
+- `reports/runs/` – Versioned pipeline and experiment outputs.
 
-The current model results and remaining limitations are documented above. Further work is required to meet all PRD success criteria and complete deployment.
+## Current Limitations
+
+- Congestion Macro-F1 is below the required PRD target.
+- Accident risk ROC-AUC is below the required PRD target.
+- Travel time and average-speed evaluation results are incomplete.
+- Prediction confidence calibration has not been established.
+- Live sensor streaming and direct traffic signal control are outside the implemented project scope.
 
 ## Project Scope
 
-FlowCast is designed as a traffic decision-support platform for the Northline Corridor. It focuses on historical traffic analytics and next-window predictions using traffic, weather, and calendar information.
-
-Direct traffic signal control, multi-city deployment, and live streaming sensor integration are outside the current project scope.
+FlowCast focuses on historical traffic analysis, machine learning-based prediction, and interactive traffic visualization for the Northline Corridor.

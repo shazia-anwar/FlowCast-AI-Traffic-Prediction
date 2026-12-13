@@ -2,13 +2,24 @@ project:
   name: FlowCast
   random_state: 42
 
+# Data inputs are project-relative. Versioned generated data stays under run_outputs.
 paths:
   raw_data: data/raw
   interim_data: data/interim
-  processed_data: data/processed/flowcast_processed_data.csv
-  models: C:/FlowCast_Models
-  reports: reports
-  figures: reports/figures
+  processed_data: data/processed
+  run_outputs: reports/runs
+  model_root: C:/FlowCast_Models
+
+# A dedicated dashboard run keeps the current dashboard on its existing P1 results.
+dashboard:
+  run_id: priority1_causal_v1
+
+# Never reuse this ID: the pipeline refuses to run if either output directory exists.
+pipeline:
+  run_id: flowcast_repro_v1
+
+priority2:
+  run_id: priority2_horizon_safe_v1
 
 data:
   traffic_file: traffic_sensor_log.csv

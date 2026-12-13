@@ -1,0 +1,2 @@
+source_candidate_rows,rows_excluded_without_a_valid_next_half_hour_window,rows_excluded_with_missing_next_window_targets,rows_retained_with_missing_features_for_train_only_imputation,test_start,test_end,classical_lstm_common_test_rows,classical_lstm_common_test_timestamps,volume_test_key_mismatches,train_end,validation_end
+176701,4410,0,1175,2025-05-09 07:30:00,2025-05-31 23:00:00,19336,1088,0,2025-04-16 15:30:00,2025-05-09 07:00:00

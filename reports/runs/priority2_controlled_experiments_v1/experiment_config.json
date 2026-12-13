@@ -1,0 +1,56 @@
+{
+  "locked_test_boundary": "2025-05-09 07:00:00",
+  "saved_train_boundary": "2025-04-16 15:30:00",
+  "test_rows_scored": 0,
+  "event_proximity_included": false,
+  "feature_preprocessing": "numeric median imputer, categorical constant imputer and one-hot encoder, and SVM scaler are fitted within each fold pipeline",
+  "congestion_extra_sample_weight_factors": [
+    1.0,
+    1.25,
+    1.5
+  ],
+  "congestion_score_policies": {
+    "argmax": {
+      "Heavy": 1.0,
+      "Severe": 1.0
+    },
+    "heavy_1.05_severe_1.10": {
+      "Heavy": 1.05,
+      "Severe": 1.1
+    },
+    "heavy_1.10_severe_1.20": {
+      "Heavy": 1.1,
+      "Severe": 1.2
+    }
+  },
+  "svm_c_values": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "xgboost_scale_pos_weight_multipliers": [
+    0.75,
+    1.0,
+    1.25
+  ],
+  "selected_congestion_validation_configuration": {
+    "Experiment": "RF_HS_weight_1.00",
+    "Decision_Policy": "argmax",
+    "Mean_Macro_F1": 0.7414189526464963,
+    "Std_Macro_F1": 0.021227470983916696,
+    "Min_Macro_F1": 0.7169734299336974,
+    "Max_Macro_F1": 0.7551966541453299,
+    "Folds": 3
+  },
+  "selected_accident_validation_configuration": {
+    "Experiment": "LinearSVC_C_0.5",
+    "Mean_ROC_AUC": 0.6067918549261214,
+    "Std_ROC_AUC": 0.031071764910543632,
+    "Mean_PR_AUC": 0.016863678845915785,
+    "Std_PR_AUC": 0.002833612797225728,
+    "Min_ROC_AUC": 0.5709145837943448,
+    "Max_ROC_AUC": 0.624996266259951,
+    "Folds": 3
+  },
+  "final_test_used_for_selection_or_tuning": false
+}

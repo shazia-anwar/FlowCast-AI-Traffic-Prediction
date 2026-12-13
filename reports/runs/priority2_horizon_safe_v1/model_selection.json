@@ -1,0 +1,9 @@
+{
+  "selection_data": "validation only",
+  "congestion_selection_metric": "macro F1",
+  "accident_selection_metric": "ROC-AUC",
+  "selected_models": {
+    "Congestion": "Random Forest",
+    "Accident": "SVM"
+  }
+}

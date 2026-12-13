@@ -1,0 +1,2 @@
+candidate_rows_before_target_filter,eligible_target_rows,rows_excluded_for_missing_next_window,rows_excluded_for_missing_next_window_targets,rows_retained_with_missing_features_for_train_only_imputation,rows_excluded_from_sequence_evaluation_for_insufficient_history_or_gaps,common_test_rows,common_test_timestamps,train_end,validation_end,test_end
+176701,172291,4410,0,1175,41959,19336,1088,2025-04-16 15:30:00,2025-05-09 07:00:00,2025-05-31 23:00:00
